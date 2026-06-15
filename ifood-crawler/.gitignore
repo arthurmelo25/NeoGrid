@@ -1,0 +1,7 @@
+node_modules/
+**/node_modules/
+*.log
+node-crawler/data/*.json
+node-crawler/data/*.csv
+node-crawler/data/diagnostics/
+node-crawler/data/reports/

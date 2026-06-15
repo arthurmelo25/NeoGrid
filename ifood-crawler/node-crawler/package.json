@@ -1,0 +1,25 @@
+{
+  "name": "ifood-node-crawler",
+  "version": "1.0.0",
+  "description": "Resilient crawler for iFood product URLs",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "crawl": "node src/index.js",
+    "crawl:batches": "node src/crawlBatches.js",
+    "session:bootstrap": "node src/sessionBootstrap.js",
+    "report:diagnostics": "node src/diagnosticsReport.js",
+    "report:compare": "node src/compareRuns.js",
+    "report:markdown": "node src/markdownReport.js",
+    "report:json": "node src/jsonReport.js",
+    "pipeline:run": "node src/pipelineRun.js",
+    "quality:gate": "node src/qualityGate.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "^1.53.0"
+  }
+}
